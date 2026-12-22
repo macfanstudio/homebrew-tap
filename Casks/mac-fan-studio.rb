@@ -1,6 +1,6 @@
 cask "mac-fan-studio" do
-  version "1.9.2"
-  sha256 "de9ab6a6581c9b60940c3dd8c5d2bd07007b3e94d7ce1d014df064cd7f1e02ed"
+  version "1.10"
+  sha256 "f223f411f1f268ed622e25957c4144d713b0d703cf44c28be48255c0ae76797a"
 
   url "https://github.com/macfanstudio/macfanstudio.github.io/releases/download/v#{version}/Mac-Fan-Studio-#{version}.dmg"
   name "Mac Fan Studio"
